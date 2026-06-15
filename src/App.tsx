@@ -451,6 +451,7 @@ export default function App() {
                             className="w-full h-full transform-style-3d origin-center"
                           >
                             <TarotCardArt 
+                              cardId={card.id}
                               glyph={card.glyph}
                               isFaceUp={true}
                               name={card.name}
@@ -461,6 +462,7 @@ export default function App() {
                           </motion.div>
                         ) : (
                           <TarotCardArt 
+                            cardId={card.id}
                             glyph={card.glyph}
                             isFaceUp={false}
                             name={card.name}
