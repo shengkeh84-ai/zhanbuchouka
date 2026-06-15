@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&display=swap');
+@import "tailwindcss";
+
+:root {
+  --gold: #d4af37;
+  --violet-glow: rgba(138, 43, 226, 0.4);
+  --deep-black: #050208;
+  --midnight: #1a0b2e;
+}
+
+@theme {
+  --font-serif: "Cinzel", "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-italic-serif: "Cormorant Garamond", serif;
+}
+
+body {
+  background-color: var(--deep-black);
+  color: #fef08a;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom glowing effects inspired by Immersive UI */
+.gold-glow {
+  text-shadow: 0 0 15px rgba(212, 175, 55, 0.6);
+}
+
+.violet-glow {
+  box-shadow: 0 0 50px var(--violet-glow);
+}
+
+.gold-border-gradient {
+  border-image: linear-gradient(to right, #b45309, var(--gold), #b45309) 1;
+}
+
+/* Custom scroll bar hides */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Slot machine mask overlay styling with Immersive UI depths */
+.slot-overlay {
+  background: linear-gradient(
+    to bottom,
+    #050208 0%,
+    rgba(5, 2, 8, 0.55) 20%,
+    transparent 40%,
+    transparent 60%,
+    rgba(5, 2, 8, 0.55) 80%,
+    #050208 100%
+  );
+}
+

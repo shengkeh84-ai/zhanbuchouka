@@ -1,0 +1,6 @@
+{
+  "name": "Eve Oracle",
+  "description": "A premium, mysterious, cinematic tarot ritual web app for personal screen recording.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
