@@ -760,7 +760,7 @@ export default function App() {
                         id="spin-trigger"
                         onClick={spinBirthdaySignal}
                         disabled={isSpinning}
-                        className={`w-full max-w-[220px] py-4 rounded-xl border border-[#d4af37] bg-zinc-950 font-serif text-xs tracking-[0.3em] font-medium text-amber-200 uppercase flex items-center justify-center gap-2 relative overflow-hidden cursor-pointer ${
+                        className={`w-full max-w-[220px] mx-auto py-4 rounded-xl border border-[#d4af37] bg-zinc-950 font-serif text-xs tracking-[0.3em] font-medium text-amber-200 uppercase flex items-center justify-center gap-2 relative overflow-hidden cursor-pointer ${
                           isSpinning ? "opacity-60 cursor-not-allowed" : "shadow-[0_0_20px_rgba(212,175,55,0.08)]"
                         }`}
                       >
